@@ -1,0 +1,4 @@
+gspread
+openpyxl
+playwright
+pytest

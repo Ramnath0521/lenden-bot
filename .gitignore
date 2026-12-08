@@ -1,0 +1,7 @@
+.venv/
+.profile/
+output/
+__pycache__/
+secrets/
+config.json
+.pytest_cache/

@@ -1,0 +1,22 @@
+{
+  "mode": "dry-run",
+  "sink": "google_sheets",
+  "tenures": [
+    2,
+    3
+  ],
+  "risks": [
+    "AAA",
+    "AA"
+  ],
+  "repeat_top_n": 5,
+  "max_invest_count": 4,
+  "amount_per_loan": 250,
+  "max_total_per_run": 1000,
+  "max_loans_scanned": 300,
+  "excel_path": "output/lenden_log.xlsx",
+  "google_sheets": {
+    "credentials_file": "secrets/service_account.json",
+    "spreadsheet_id": "YOUR_SPREADSHEET_ID"
+  }
+}
